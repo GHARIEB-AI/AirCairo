@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-20T07:08:48.160028",
-  "status": "COMPLETED",
+  "timestamp": "2026-12-20T07:41:27.218268",
+  "status": "FAILED",
   "completion_quality": "partial",
-  "required_missing_count": 3,
-  "phase": "COMPLETED",
+  "required_missing_count": 385,
+  "phase": "FAILED",
   "blocked_stage": null,
   "running": false,
   "active_workers": 0,
@@ -16,19 +16,32 @@
   "stall_threshold_seconds": null,
   "last_activity_at": null,
   "config": {
-    "run_id": "20261220_070615",
+    "run_id": "20261220_071958",
     "mode": "LF_ONLY",
     "oal_coverage_mode": null,
-    "started_at": "2026-12-20T07:06:15.461394",
+    "started_at": "2026-12-20T07:19:58.375663",
     "routes": [
+      "AHB-CAI",
+      "AHB-HMB",
       "AJF-CAI",
+      "AJF-HMB",
       "ALY-JED",
       "ALY-MED",
       "ALY-RUH",
+      "ALY-TIF",
+      "ALY-YNB",
+      "ASW-JED",
+      "ASW-MED",
       "ATZ-JED",
+      "ATZ-MED",
+      "ATZ-RUH",
+      "ATZ-TIF",
+      "ATZ-YNB",
+      "CAI-AHB",
       "CAI-AJF",
       "CAI-DMM",
       "CAI-ELQ",
+      "CAI-GIZ",
       "CAI-JED",
       "CAI-MED",
       "CAI-RUH",
@@ -36,15 +49,25 @@
       "CAI-TUU",
       "CAI-YNB",
       "DMM-CAI",
+      "DMM-HMB",
       "ELQ-CAI",
       "ELQ-HMB",
+      "GIZ-CAI",
+      "HMB-AHB",
+      "HMB-AJF",
+      "HMB-DMM",
       "HMB-ELQ",
       "HMB-JED",
+      "HMB-MED",
       "HMB-RUH",
+      "HMB-TIF",
+      "HMB-TUU",
+      "HMB-YNB",
       "HRG-JED",
       "HRG-MED",
       "HRG-RUH",
       "JED-ALY",
+      "JED-ASW",
       "JED-ATZ",
       "JED-CAI",
       "JED-HMB",
@@ -52,22 +75,41 @@
       "JED-LXR",
       "JED-PSD",
       "LXR-JED",
+      "LXR-MED",
+      "LXR-TIF",
+      "LXR-YNB",
       "MED-ALY",
+      "MED-ASW",
       "MED-ATZ",
       "MED-CAI",
+      "MED-HMB",
       "MED-HRG",
+      "MED-LXR",
       "PSD-JED",
+      "RMF-TIF",
       "RUH-ALY",
+      "RUH-ATZ",
       "RUH-CAI",
       "RUH-HMB",
       "RUH-HRG",
+      "SSH-JED",
+      "TIF-ALY",
+      "TIF-ATZ",
       "TIF-CAI",
+      "TIF-HMB",
+      "TIF-LXR",
       "TUU-CAI",
-      "YNB-CAI"
+      "TUU-HMB",
+      "YNB-ALY",
+      "YNB-ASW",
+      "YNB-ATZ",
+      "YNB-CAI",
+      "YNB-HMB",
+      "YNB-LXR"
     ],
-    "routes_count": 43,
-    "dates_count": 1,
-    "chunks_count": 43,
+    "routes_count": 85,
+    "dates_count": 377,
+    "chunks_count": 1468,
     "ports": [
       9222,
       9223,
@@ -82,7 +124,7 @@
     ],
     "ports_count": 10,
     "oal_workers": 0,
-    "date_range": "2026-12-22 to 2026-12-22"
+    "date_range": "2026-12-20 to 2027-12-31"
   },
   "progress": {
     "lf": 100.0,
@@ -94,11 +136,11 @@
     "oal_total_passes": 0,
     "oal_routes_completed": 0,
     "oal_routes_total": 0,
-    "excel": 100.0,
-    "overall": 100.0,
-    "run_completed": true,
+    "excel": 100,
+    "overall": 69.2,
+    "run_completed": false,
     "finalizing": false,
-    "phase": "COMPLETED",
+    "phase": "FAILED",
     "local_build_state": null,
     "docx_state": null,
     "archive_state": null,
@@ -107,8 +149,8 @@
     "public_site_live": null
   },
   "tasks": {
-    "total": 43,
-    "done": 43,
+    "total": 1468,
+    "done": 1468,
     "running": 0,
     "pending": 0,
     "failed": 0,
@@ -168,258 +210,510 @@
   },
   "pending_routes": {
     "YNB-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 31,
+      "done_tasks": 31,
       "pending_dates": [],
       "done_dates": []
     },
     "TUU-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "TIF-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 18,
+      "done_tasks": 18,
       "pending_dates": [],
       "done_dates": []
     },
     "RUH-HRG": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "RUH-HMB": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 25,
+      "done_tasks": 25,
       "pending_dates": [],
       "done_dates": []
     },
     "RUH-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 46,
+      "done_tasks": 46,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "RUH-ATZ": {
+      "total_tasks": 7,
+      "done_tasks": 7,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "MED-HRG": {
+      "total_tasks": 29,
+      "done_tasks": 29,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "MED-HMB": {
+      "total_tasks": 5,
+      "done_tasks": 5,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "MED-CAI": {
+      "total_tasks": 41,
+      "done_tasks": 41,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "MED-ALY": {
+      "total_tasks": 15,
+      "done_tasks": 15,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "JED-HRG": {
+      "total_tasks": 70,
+      "done_tasks": 70,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "JED-HMB": {
+      "total_tasks": 28,
+      "done_tasks": 28,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "JED-CAI": {
+      "total_tasks": 114,
+      "done_tasks": 114,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "JED-ALY": {
+      "total_tasks": 43,
+      "done_tasks": 43,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HRG-RUH": {
+      "total_tasks": 29,
+      "done_tasks": 29,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HRG-MED": {
+      "total_tasks": 29,
+      "done_tasks": 29,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HRG-JED": {
+      "total_tasks": 70,
+      "done_tasks": 70,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-MED": {
+      "total_tasks": 5,
+      "done_tasks": 5,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-JED": {
+      "total_tasks": 29,
+      "done_tasks": 29,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ELQ-HMB": {
+      "total_tasks": 9,
+      "done_tasks": 9,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-YNB": {
+      "total_tasks": 31,
+      "done_tasks": 31,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-TUU": {
+      "total_tasks": 17,
+      "done_tasks": 17,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-RUH": {
+      "total_tasks": 48,
+      "done_tasks": 48,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-MED": {
+      "total_tasks": 43,
+      "done_tasks": 43,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-JED": {
+      "total_tasks": 112,
+      "done_tasks": 112,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-AHB": {
+      "total_tasks": 16,
+      "done_tasks": 16,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ATZ-RUH": {
+      "total_tasks": 7,
+      "done_tasks": 7,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ATZ-JED": {
+      "total_tasks": 36,
+      "done_tasks": 36,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ALY-MED": {
+      "total_tasks": 15,
+      "done_tasks": 15,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ALY-JED": {
+      "total_tasks": 42,
+      "done_tasks": 42,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "RUH-HMB": {
+      "total_tasks": 11,
+      "done_tasks": 11,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "JED-ATZ": {
+      "total_tasks": 36,
+      "done_tasks": 36,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-RUH": {
+      "total_tasks": 11,
+      "done_tasks": 11,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-ELQ": {
+      "total_tasks": 9,
+      "done_tasks": 9,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "DMM-CAI": {
+      "total_tasks": 20,
+      "done_tasks": 20,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-DMM": {
+      "total_tasks": 25,
+      "done_tasks": 25,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-AJF": {
+      "total_tasks": 16,
+      "done_tasks": 16,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "AJF-CAI": {
+      "total_tasks": 16,
+      "done_tasks": 16,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "MED-ATZ": {
+      "total_tasks": 7,
+      "done_tasks": 7,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-DMM": {
+      "total_tasks": 9,
+      "done_tasks": 9,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ELQ-CAI": {
+      "total_tasks": 19,
+      "done_tasks": 19,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "DMM-HMB": {
+      "total_tasks": 9,
+      "done_tasks": 9,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ATZ-MED": {
+      "total_tasks": 7,
+      "done_tasks": 7,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "GIZ-CAI": {
+      "total_tasks": 12,
+      "done_tasks": 12,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-ELQ": {
+      "total_tasks": 17,
+      "done_tasks": 17,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "AHB-CAI": {
+      "total_tasks": 24,
+      "done_tasks": 24,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-GIZ": {
+      "total_tasks": 12,
+      "done_tasks": 12,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "TUU-HMB": {
+      "total_tasks": 5,
+      "done_tasks": 5,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-TUU": {
+      "total_tasks": 5,
+      "done_tasks": 5,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-AJF": {
+      "total_tasks": 5,
+      "done_tasks": 5,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-AHB": {
+      "total_tasks": 6,
+      "done_tasks": 6,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "AJF-HMB": {
+      "total_tasks": 6,
+      "done_tasks": 6,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "AHB-HMB": {
+      "total_tasks": 6,
+      "done_tasks": 6,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "TIF-CAI": {
+      "total_tasks": 28,
+      "done_tasks": 28,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "TIF-HMB": {
+      "total_tasks": 7,
+      "done_tasks": 7,
       "pending_dates": [],
       "done_dates": []
     },
     "RUH-ALY": {
+      "total_tasks": 16,
+      "done_tasks": 16,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-TIF": {
+      "total_tasks": 7,
+      "done_tasks": 7,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "CAI-TIF": {
+      "total_tasks": 35,
+      "done_tasks": 35,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ALY-RUH": {
+      "total_tasks": 15,
+      "done_tasks": 15,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "YNB-ALY": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "TIF-ALY": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ALY-YNB": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ALY-TIF": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "YNB-HMB": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "TIF-LXR": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
     "PSD-JED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "MED-HRG": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "MED-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "MED-ATZ": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "MED-ALY": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 6,
+      "done_tasks": 6,
       "pending_dates": [],
       "done_dates": []
     },
     "LXR-JED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 7,
+      "done_tasks": 7,
       "pending_dates": [],
       "done_dates": []
     },
     "JED-PSD": {
-      "total_tasks": 1,
-      "done_tasks": 1,
+      "total_tasks": 5,
+      "done_tasks": 5,
       "pending_dates": [],
       "done_dates": []
     },
     "JED-LXR": {
+      "total_tasks": 7,
+      "done_tasks": 7,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "JED-ASW": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "HMB-YNB": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "JED-HRG": {
+    "ASW-JED": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "TIF-ATZ": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "RMF-TIF": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "JED-HMB": {
+    "MED-LXR": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "JED-CAI": {
+    "LXR-MED": {
+      "total_tasks": 2,
+      "done_tasks": 2,
+      "pending_dates": [],
+      "done_dates": []
+    },
+    "ATZ-TIF": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "JED-ATZ": {
+    "YNB-ATZ": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "JED-ALY": {
+    "LXR-TIF": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "HRG-RUH": {
+    "ATZ-YNB": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "HRG-MED": {
+    "YNB-ASW": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "HRG-JED": {
+    "YNB-LXR": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "HMB-RUH": {
+    "LXR-YNB": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "HMB-JED": {
+    "SSH-JED": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "HMB-ELQ": {
+    "MED-ASW": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
       "done_dates": []
     },
-    "ELQ-HMB": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "ELQ-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "DMM-CAI": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-YNB": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-TUU": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-TIF": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-RUH": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-MED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-JED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-ELQ": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-DMM": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "CAI-AJF": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "ATZ-JED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "ALY-RUH": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "ALY-MED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "ALY-JED": {
-      "total_tasks": 1,
-      "done_tasks": 1,
-      "pending_dates": [],
-      "done_dates": []
-    },
-    "AJF-CAI": {
+    "ASW-MED": {
       "total_tasks": 1,
       "done_tasks": 1,
       "pending_dates": [],
@@ -428,25 +722,30 @@
   },
   "running_tasks": [],
   "excel_files": [
-    "ALEXANDRIA_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "AL_JOUF_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "AL_QASSIM_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "ASSIUT_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "CAIRO_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "DAMMAM_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "HMB_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "HURGHADA_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "JEDDAH_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "LOAD_FACTOR_SUMMARY_22-12-26_TO_22-DEC-26_generated_at_20dec_07.07.xlsx",
-    "LUXOR_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "MEDINA_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "PSD_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "RIYADH_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "TABUK_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "TAIF_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-    "YANBU_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx"
+    "ABHA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "ALEXANDRIA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "AL_JOUF_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "AL_QASSIM_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "ASSIUT_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "ASWAN_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "CAIRO_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "DAMMAM_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "HMB_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "HURGHADA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "JAZAN_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "JEDDAH_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx",
+    "LUXOR_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "MARSA_ALAM_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "MEDINA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "PSD_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "RIYADH_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "SHARM_EL_SHEIKH_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "TABUK_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "TAIF_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+    "YANBU_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx"
   ],
-  "excel_count": 17,
+  "excel_count": 22,
   "speed_metrics": {
     "speed_per_minute": 0.0,
     "speed_per_hour": 0.0,
@@ -472,382 +771,1973 @@
   },
   "live_logs": {
     "lines": [
-      "2026-12-20 07:07:52 | INFO     | Result processor stopped",
-      "2026-12-20 07:07:52 | INFO     | Result processor stopped",
-      "[WRITER] Competitive report skipped by mode LF_ONLY.",
       "============================================================",
-      "[TIMER][STAGE] Whole-run finalization",
-      "EXTRACTION COMPLETE - FINALIZING OUTPUTS",
-      "============================================================",
-      "Tasks Completed: 43/43",
+      "Tasks Completed: 1468/1468",
       "Certification pending: the report package must be",
       "generated, validated and published before this run",
       "can be recorded as successful.",
       "============================================================",
-      "[LF PUBLISH] Reconciled with the certified summary: 0 rows updated; 0 published rows not in it",
-      "[LF ARCHIVE] PUBLISHED RUN_20261220_070615_B002 (46 flight-days in 2 batches)",
-      "2026-12-20 07:08:48 | INFO     | Run marked as COMPLETED",
-      "2026-12-20 07:08:48 | INFO     | Run marked as COMPLETED",
-      "[LF_ONLY] FINAL RUN STATE: SUCCESS; data quality=partial; gaps=3"
+      "2026-12-20 07:41:26 | ERROR    | [LF_ONLY] Finalization failed at semantic_certification",
+      "Traceback (most recent call last):",
+      "File \"D:\\CODERED\\LAB\\market_insights\\orchestration\\queue_worker_system.py\", line 16864, in _finalize_lf_only_archive",
+      "raise RuntimeError(\"LF isolation/certification failed: \" + str(original_semantic.get(\"failures\"))[:1200])",
+      "RuntimeError: LF isolation/certification failed: [{'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2272, 'route': None, 'date': None, 'flight': 'SM330'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2326, 'route': None, 'date': None, 'flight': 'SM329'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2580, 'route': None, 'date': None, 'flight': 'SM323'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2616, 'route': None, 'date': None, 'flight': 'SM482'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row",
+      "2026-12-20 07:41:26 | ERROR    | [LF_ONLY] Finalization failed at semantic_certification",
+      "Traceback (most recent call last):",
+      "File \"D:\\CODERED\\LAB\\market_insights\\orchestration\\queue_worker_system.py\", line 16864, in _finalize_lf_only_archive",
+      "raise RuntimeError(\"LF isolation/certification failed: \" + str(original_semantic.get(\"failures\"))[:1200])",
+      "RuntimeError: LF isolation/certification failed: [{'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2272, 'route': None, 'date': None, 'flight': 'SM330'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2326, 'route': None, 'date': None, 'flight': 'SM329'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2580, 'route': None, 'date': None, 'flight': 'SM323'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row', 'items': [{'workbook': 'LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx', 'sheet': 'CANCELLED_FLIGHTS', 'row': 2616, 'route': None, 'date': None, 'flight': 'SM482'}], 'scope': 'RUN'}, {'code': 'lf_summary_rejected_row', 'message': 'Rejected LF summary row",
+      "2026-12-20 07:41:26 | ERROR    | Run marked as FAILED: LF_ONLY finalization failed at semantic_certification",
+      "2026-12-20 07:41:26 | ERROR    | Run marked as FAILED: LF_ONLY finalization failed at semantic_certification",
+      "[LF_ONLY] FINAL RUN STATE: LF_ONLY_FINALIZATION_FAILED; data quality=partial; gaps=385"
     ],
-    "file": "LF_YNB-CAI_20261220_070726.log",
-    "total_lines": 1934
+    "file": "LF_RUH-CAI_20261220_073206.log",
+    "total_lines": 3380
   },
   "flight_booking_data": {
     "flights": [
       {
+        "flight": "SM496",
+        "route": "MED-CAI",
+        "date": "Monday, December 28, 2026",
+        "lst_sold": "2026-12-13 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 2,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "S3",
+        "lf_percent": 98.3,
+        "capacity": 176,
+        "booked": 173,
+        "extracted_at": "2026-12-20T07:26:58.796790"
+      },
+      {
+        "flight": "SM494",
+        "route": "MED-CAI",
+        "date": "Monday, December 28, 2026",
+        "lst_sold": "2026-12-19 00:00:00",
+        "to_day": 0,
+        "y_day": 2,
+        "weekly": 12,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "O4",
+        "lf_percent": 74.4,
+        "capacity": 180,
+        "booked": 134,
+        "extracted_at": "2026-12-20T07:26:56.243008"
+      },
+      {
+        "flight": "SM988",
+        "route": "JED-CAI",
+        "date": "Monday, January 04, 2027",
+        "lst_sold": "2026-12-07 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 0,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "H7",
+        "lf_percent": 95.6,
+        "capacity": 180,
+        "booked": 172,
+        "extracted_at": "2026-12-20T07:26:50.157157"
+      },
+      {
         "flight": "SM480",
         "route": "JED-CAI",
-        "date": "Tuesday, December 22, 2026",
+        "date": "Monday, January 04, 2027",
         "lst_sold": "2026-12-06 00:00:00",
         "to_day": 0,
         "y_day": 0,
         "weekly": 0,
         "lpl_status": "complete",
         "lpl_reason": "complete",
-        "lowest_avail": "S9",
-        "lf_percent": 70.6,
-        "capacity": 180,
-        "booked": 127,
-        "extracted_at": "2026-12-20T07:07:10.242877"
-      },
-      {
-        "flight": "SM478",
-        "route": "JED-CAI",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-16 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 1,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "L9",
-        "lf_percent": 89.4,
-        "capacity": 180,
-        "booked": 161,
-        "extracted_at": "2026-12-20T07:07:07.831482"
-      },
-      {
-        "flight": "SM479",
-        "route": "CAI-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-16 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 7,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
         "lowest_avail": "CLOSED",
-        "lf_percent": 100.6,
-        "capacity": 175,
-        "booked": 176,
-        "extracted_at": "2026-12-20T07:07:07.450656"
+        "lf_percent": 103.4,
+        "capacity": 176,
+        "booked": 182,
+        "extracted_at": "2026-12-20T07:26:47.702062"
       },
       {
-        "flight": "SM476",
-        "route": "JED-CAI",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-14 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 9,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "W9",
-        "lf_percent": 82.2,
-        "capacity": 180,
-        "booked": 148,
-        "extracted_at": "2026-12-20T07:07:05.225071"
-      },
-      {
-        "flight": "SM477",
-        "route": "CAI-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 4,
-        "weekly": 43,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "V6",
-        "lf_percent": 96.7,
-        "capacity": 180,
-        "booked": 174,
-        "extracted_at": "2026-12-20T07:07:05.154186"
-      },
-      {
-        "flight": "SM475",
-        "route": "CAI-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-20 00:00:00",
-        "to_day": 1,
-        "y_day": 22,
-        "weekly": 47,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "S9",
-        "lf_percent": 86.1,
-        "capacity": 180,
-        "booked": 155,
-        "extracted_at": "2026-12-20T07:07:02.409864"
-      },
-      {
-        "flight": "SM472",
-        "route": "JED-CAI",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 2,
-        "weekly": 23,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "T9",
-        "lf_percent": 90.6,
-        "capacity": 180,
-        "booked": 163,
-        "extracted_at": "2026-12-20T07:07:02.373732"
-      },
-      {
-        "flight": "SM975",
-        "route": "ATZ-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 3,
-        "weekly": 12,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "U8",
-        "lf_percent": 60.0,
-        "capacity": 180,
-        "booked": 108,
-        "extracted_at": "2026-12-20T07:07:00.342866"
-      },
-      {
-        "flight": "SM435",
-        "route": "HMB-ELQ",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-20 00:00:00",
-        "to_day": 0,
-        "y_day": 9,
-        "weekly": 94,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "T9",
-        "lf_percent": 73.9,
-        "capacity": 180,
-        "booked": 133,
-        "extracted_at": "2026-12-20T07:06:59.946088"
-      },
-      {
-        "flight": "SM471",
-        "route": "CAI-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-15 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 29,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "Y4",
-        "lf_percent": 97.8,
-        "capacity": 180,
-        "booked": 176,
-        "extracted_at": "2026-12-20T07:06:59.651756"
-      },
-      {
-        "flight": "SM421",
-        "route": "ATZ-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 2,
-        "weekly": 29,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "I9",
-        "lf_percent": 79.4,
-        "capacity": 180,
-        "booked": 143,
-        "extracted_at": "2026-12-20T07:06:59.505428"
-      },
-      {
-        "flight": "SM957",
-        "route": "ALY-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 2,
-        "weekly": 2,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "G2",
-        "lf_percent": 95.6,
-        "capacity": 180,
-        "booked": 172,
-        "extracted_at": "2026-12-20T07:06:56.609368"
-      },
-      {
-        "flight": "SM259",
-        "route": "ATZ-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 4,
-        "weekly": 41,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "I9",
-        "lf_percent": 42.9,
-        "capacity": 175,
-        "booked": 75,
-        "extracted_at": "2026-12-20T07:06:56.554608"
-      },
-      {
-        "flight": "SM495",
-        "route": "CAI-MED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-17 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 39,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "B9",
-        "lf_percent": 95.0,
-        "capacity": 180,
-        "booked": 171,
-        "extracted_at": "2026-12-20T07:06:56.268218"
-      },
-      {
-        "flight": "SM473",
-        "route": "HRG-JED",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 4,
-        "weekly": 19,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "B1",
-        "lf_percent": 98.9,
-        "capacity": 180,
-        "booked": 178,
-        "extracted_at": "2026-12-20T07:06:56.006863"
-      },
-      {
-        "flight": "SM976",
-        "route": "JED-ATZ",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-11-14 00:00:00",
+        "flight": "SM454",
+        "route": "JED-LXR",
+        "date": "Monday, December 21, 2026",
+        "lst_sold": "2026-12-05 00:00:00",
         "to_day": 0,
         "y_day": 0,
         "weekly": 0,
         "lpl_status": "complete",
         "lpl_reason": "complete",
         "lowest_avail": "CLOSED",
+        "lf_percent": 101.1,
+        "capacity": 180,
+        "booked": 182,
+        "extracted_at": "2026-12-20T07:26:47.273798"
+      },
+      {
+        "flight": "SM478",
+        "route": "JED-CAI",
+        "date": "Monday, January 04, 2027",
+        "lst_sold": "2026-12-17 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 15,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "Y2",
+        "lf_percent": 98.9,
+        "capacity": 176,
+        "booked": 174,
+        "extracted_at": "2026-12-20T07:26:44.483149"
+      },
+      {
+        "flight": "SM480",
+        "route": "JED-CAI",
+        "date": "Friday, December 25, 2026",
+        "lst_sold": "2026-12-09 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 0,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "L3",
+        "lf_percent": 98.3,
+        "capacity": 176,
+        "booked": 173,
+        "extracted_at": "2026-12-20T07:26:42.337628"
+      },
+      {
+        "flight": "SM422",
+        "route": "JED-LXR",
+        "date": "Tuesday, December 22, 2026",
+        "lst_sold": "2026-12-18 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 1,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "CLOSED",
+        "lf_percent": 99.4,
+        "capacity": 180,
+        "booked": 179,
+        "extracted_at": "2026-12-20T07:26:41.179696"
+      },
+      {
+        "flight": "SM476",
+        "route": "JED-CAI",
+        "date": "Monday, January 04, 2027",
+        "lst_sold": "2026-11-10 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 0,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "T9",
+        "lf_percent": 88.1,
+        "capacity": 176,
+        "booked": 155,
+        "extracted_at": "2026-12-20T07:26:41.168103"
+      },
+      {
+        "flight": "SM478",
+        "route": "JED-CAI",
+        "date": "Friday, December 25, 2026",
+        "lst_sold": "2026-12-19 00:00:00",
+        "to_day": 0,
+        "y_day": 1,
+        "weekly": 4,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "W9",
+        "lf_percent": 82.4,
+        "capacity": 176,
+        "booked": 145,
+        "extracted_at": "2026-12-20T07:26:38.438344"
+      },
+      {
+        "flight": "SM476",
+        "route": "JED-CAI",
+        "date": "Friday, December 25, 2026",
+        "lst_sold": "2026-12-19 00:00:00",
+        "to_day": 0,
+        "y_day": 8,
+        "weekly": 51,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "U7",
+        "lf_percent": 54.5,
+        "capacity": 176,
+        "booked": 96,
+        "extracted_at": "2026-12-20T07:26:34.806953"
+      },
+      {
+        "flight": "SM492",
+        "route": "JED-LXR",
+        "date": "Wednesday, December 23, 2026",
+        "lst_sold": "2026-12-20 00:00:00",
+        "to_day": 1,
+        "y_day": 4,
+        "weekly": 16,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "S4",
+        "lf_percent": 97.2,
+        "capacity": 180,
+        "booked": 175,
+        "extracted_at": "2026-12-20T07:26:34.395193"
+      },
+      {
+        "flight": "SM454",
+        "route": "JED-LXR",
+        "date": "Thursday, December 24, 2026",
+        "lst_sold": "2026-12-17 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 19,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "CLOSED",
         "lf_percent": 100.0,
         "capacity": 180,
         "booked": 180,
-        "extracted_at": "2026-12-20T07:06:55.601757"
+        "extracted_at": "2026-12-20T07:26:27.461449"
       },
       {
-        "flight": "SM958",
-        "route": "JED-ALY",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-16 00:00:00",
+        "flight": "SM480",
+        "route": "JED-CAI",
+        "date": "Tuesday, December 29, 2026",
+        "lst_sold": "2026-12-13 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 47,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "O1",
+        "lf_percent": 99.4,
+        "capacity": 176,
+        "booked": 175,
+        "extracted_at": "2026-12-20T07:26:23.689308"
+      },
+      {
+        "flight": "SM477",
+        "route": "CAI-JED",
+        "date": "Sunday, December 20, 2026",
+        "lst_sold": "2026-12-18 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 33,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "M1",
+        "lf_percent": 99.4,
+        "capacity": 175,
+        "booked": 174,
+        "extracted_at": "2026-12-20T07:26:21.563435"
+      },
+      {
+        "flight": "SM478",
+        "route": "JED-CAI",
+        "date": "Tuesday, December 29, 2026",
+        "lst_sold": "2026-12-18 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 14,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "T8",
+        "lf_percent": 95.5,
+        "capacity": 176,
+        "booked": 168,
+        "extracted_at": "2026-12-20T07:26:20.870599"
+      },
+      {
+        "flight": "SM974",
+        "route": "JED-LXR",
+        "date": "Saturday, December 26, 2026",
+        "lst_sold": "2026-12-17 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 2,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "CLOSED",
+        "lf_percent": 99.4,
+        "capacity": 180,
+        "booked": 179,
+        "extracted_at": "2026-12-20T07:26:20.377146"
+      },
+      {
+        "flight": "SM475",
+        "route": "CAI-JED",
+        "date": "Sunday, December 20, 2026",
+        "lst_sold": "2026-12-20 00:00:00",
+        "to_day": 4,
+        "y_day": 1,
+        "weekly": 22,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "CLOSED",
+        "lf_percent": 99.4,
+        "capacity": 175,
+        "booked": 174,
+        "extracted_at": "2026-12-20T07:26:18.397872"
+      },
+      {
+        "flight": "SM476",
+        "route": "JED-CAI",
+        "date": "Tuesday, December 29, 2026",
+        "lst_sold": "2026-12-15 00:00:00",
         "to_day": 0,
         "y_day": 0,
         "weekly": 3,
         "lpl_status": "complete",
         "lpl_reason": "complete",
-        "lowest_avail": "X6",
-        "lf_percent": 50.6,
-        "capacity": 180,
-        "booked": 91,
-        "extracted_at": "2026-12-20T07:06:55.575978"
+        "lowest_avail": "S9",
+        "lf_percent": 92.6,
+        "capacity": 176,
+        "booked": 163,
+        "extracted_at": "2026-12-20T07:26:17.995438"
       },
       {
-        "flight": "SM434",
-        "route": "DMM-CAI",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-18 00:00:00",
+        "flight": "SM480",
+        "route": "JED-CAI",
+        "date": "Saturday, December 26, 2026",
+        "lst_sold": "2026-12-17 00:00:00",
         "to_day": 0,
         "y_day": 0,
-        "weekly": 56,
+        "weekly": 2,
         "lpl_status": "complete",
         "lpl_reason": "complete",
-        "lowest_avail": "X9",
-        "lf_percent": 55.0,
-        "capacity": 180,
-        "booked": 99,
-        "extracted_at": "2026-12-20T07:06:55.408883"
-      },
-      {
-        "flight": "SM436",
-        "route": "ELQ-HMB",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 7,
-        "weekly": 70,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "X4",
-        "lf_percent": 71.7,
-        "capacity": 180,
-        "booked": 129,
-        "extracted_at": "2026-12-20T07:06:54.965522"
-      },
-      {
-        "flight": "SM486",
-        "route": "MED-ALY",
-        "date": "Tuesday, December 22, 2026",
-        "lst_sold": "2026-12-19 00:00:00",
-        "to_day": 0,
-        "y_day": 2,
-        "weekly": 6,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "G7",
-        "lf_percent": 96.0,
-        "capacity": 177,
-        "booked": 170,
-        "extracted_at": "2026-12-20T07:06:54.804716"
+        "lowest_avail": "V2",
+        "lf_percent": 81.8,
+        "capacity": 176,
+        "booked": 144,
+        "extracted_at": "2026-12-20T07:26:17.929611"
       }
     ],
-    "updated_at": "2026-12-20T07:07:10.242881",
-    "total_extracted": 40
+    "updated_at": "2026-12-20T07:26:58.796797",
+    "total_extracted": 136
   },
   "validation": {
-    "timestamp": "2026-12-20T07:07:51.093503",
+    "timestamp": "2026-12-20T07:40:45.906284",
     "passed": false,
-    "routes_checked": 43,
-    "dates_expected": 1,
-    "required_missing_count": 3,
-    "required_route_date_count": 2,
+    "routes_checked": 85,
+    "dates_expected": 377,
+    "required_missing_count": 385,
+    "required_route_date_count": 135,
     "intentional_exclusion_count": 0,
     "lf": {
       "status": "incomplete",
-      "required_missing_count": 2,
+      "required_missing_count": 227,
       "required_missing": [
         {
-          "route": "JED-HMB",
-          "date": "2026-12-22",
+          "route": "AHB-CAI",
+          "date": "2027-08-18",
           "reason": "no_lf_result_record"
         },
         {
-          "route": "MED-CAI",
-          "date": "2026-12-22",
+          "route": "AHB-CAI",
+          "date": "2027-08-21",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AHB-HMB",
+          "date": "2027-01-10",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AHB-HMB",
+          "date": "2027-01-17",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AHB-HMB",
+          "date": "2027-01-24",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AHB-HMB",
+          "date": "2027-01-31",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AHB-HMB",
+          "date": "2027-02-07",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AHB-HMB",
+          "date": "2027-02-14",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "AJF-CAI",
+          "date": "2027-05-13",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ALY-MED",
+          "date": "2027-03-28",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ALY-RUH",
+          "date": "2027-09-12",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ALY-RUH",
+          "date": "2027-09-26",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ATZ-MED",
+          "date": "2027-01-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-GIZ",
+          "date": "2026-12-31",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-GIZ",
+          "date": "2027-02-04",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-MED",
+          "date": "2027-01-27",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-MED",
+          "date": "2027-01-28",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-01-10",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-01-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-01-12",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-01-14",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-01-24",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-03-07",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-03-08",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-03-09",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-03-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-RUH",
+          "date": "2027-03-14",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-TIF",
+          "date": "2027-08-08",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-TUU",
+          "date": "2027-02-17",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-TUU",
+          "date": "2027-02-24",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "CAI-TUU",
+          "date": "2027-03-03",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "DMM-CAI",
+          "date": "2027-08-16",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ELQ-CAI",
+          "date": "2027-03-21",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ELQ-CAI",
+          "date": "2027-03-23",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ELQ-CAI",
+          "date": "2027-03-25",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "ELQ-CAI",
+          "date": "2027-03-28",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-JED",
+          "date": "2027-03-01",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-MED",
+          "date": "2027-01-18",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-MED",
+          "date": "2027-01-25",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-MED",
+          "date": "2027-03-15",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-MED",
+          "date": "2027-03-22",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-01-25",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-01-26",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-01-27",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-01-28",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-01-29",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-02-09",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-02-17",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-02-18",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-02-19",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-02-20",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-02-21",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-03-23",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-03-24",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-03-25",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-03-26",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "HRG-RUH",
+          "date": "2027-03-27",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-23",
+          "reason": "lpl_incomplete",
+          "row_index": 3,
+          "flight": "SM2832",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-23",
+          "reason": "outbound_incomplete",
+          "row_index": 3,
+          "flight": "SM2832",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-19",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM2572",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-19",
+          "reason": "outbound_incomplete",
+          "row_index": 2,
+          "flight": "SM2572",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-19",
+          "reason": "lpl_incomplete",
+          "row_index": 3,
+          "flight": "SM2832",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-19",
+          "reason": "outbound_incomplete",
+          "row_index": 3,
+          "flight": "SM2832",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM2270",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 2,
+          "flight": "SM2270",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 3,
+          "flight": "SM2286",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_cancelled"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 3,
+          "flight": "SM2286",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-22",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2268",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-22",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2268",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-20",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM2832",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-20",
+          "reason": "outbound_incomplete",
+          "row_index": 2,
+          "flight": "SM2832",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-13",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM2832",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-13",
+          "reason": "outbound_incomplete",
+          "row_index": 2,
+          "flight": "SM2832",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-12",
           "reason": "lpl_incomplete",
           "row_index": 1,
-          "flight": "SM496",
+          "flight": "SM2832",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-12",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2832",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-10",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM2272",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-10",
+          "reason": "outbound_incomplete",
+          "row_index": 2,
+          "flight": "SM2272",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-16",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM2832",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-16",
+          "reason": "outbound_incomplete",
+          "row_index": 2,
+          "flight": "SM2832",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-15",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2268",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-15",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2268",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-09",
+          "reason": "lpl_incomplete",
+          "row_index": 3,
+          "flight": "SM2288",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-09",
+          "reason": "outbound_incomplete",
+          "row_index": 3,
+          "flight": "SM2288",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-08",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2268",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-08",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2268",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-08",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2284",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-08",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2284",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-08",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2286",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-08",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2286",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-01-03",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM452",
           "lpl_status": "incomplete",
           "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-01-03",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM492",
+          "lpl_status": "incomplete",
+          "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-01-03",
+          "reason": "lpl_incomplete",
+          "row_index": 2,
+          "flight": "SM952",
+          "lpl_status": "incomplete",
+          "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2026-12-30",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM252",
+          "lpl_status": "incomplete",
+          "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2026-12-30",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM956",
+          "lpl_status": "incomplete",
+          "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2026-12-29",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM452",
+          "lpl_status": "incomplete",
+          "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2026-12-29",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM958",
+          "lpl_status": "incomplete",
+          "lpl_reason": "detail_no_resend"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-01-29",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-ASW",
+          "date": "2027-03-24",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM2872",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ASW",
+          "date": "2027-03-24",
+          "reason": "outbound_incomplete",
+          "row_index": 0,
+          "flight": "SM2872",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ASW",
+          "date": "2027-03-24",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2874",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ASW",
+          "date": "2027-03-24",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2874",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ASW",
+          "date": "2027-03-22",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM2262",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ASW",
+          "date": "2027-03-22",
+          "reason": "outbound_incomplete",
+          "row_index": 0,
+          "flight": "SM2262",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-03-27",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2290",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-03-27",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2290",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-03-20",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2286",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_cancelled"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-03-20",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2286",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-03-12",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM2268",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-03-12",
+          "reason": "outbound_incomplete",
+          "row_index": 0,
+          "flight": "SM2268",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-ATZ",
+          "date": "2027-04-13",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2268",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2268",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2284",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2284",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "reason": "lpl_incomplete",
+          "row_index": 8,
+          "flight": "SM2288",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "reason": "outbound_incomplete",
+          "row_index": 8,
+          "flight": "SM2288",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-20",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2262",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-20",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2262",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2252",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2252",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 8,
+          "flight": "SM2254",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 8,
+          "flight": "SM2254",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 9,
+          "flight": "SM2264",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 9,
+          "flight": "SM2264",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 10,
+          "flight": "SM2284",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 10,
+          "flight": "SM2284",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 11,
+          "flight": "SM2288",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 11,
+          "flight": "SM2288",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 12,
+          "flight": "SM2290",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 12,
+          "flight": "SM2290",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-19",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2256",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-19",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2256",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-19",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2284",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-19",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2284",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-08",
+          "reason": "lpl_incomplete",
+          "row_index": 3,
+          "flight": "SM2264",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-08",
+          "reason": "outbound_incomplete",
+          "row_index": 3,
+          "flight": "SM2264",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2258",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2258",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2262",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2262",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2274",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2274",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-11",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2272",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-11",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2272",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-02-11",
+          "reason": "outbound_station_mismatch",
+          "row_index": 4,
+          "flight": "SM474",
+          "withheld": 9
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-10",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2264",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-10",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2264",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-10",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2288",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-10",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2288",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-09",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2252",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-09",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2252",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-09",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2254",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-09",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2254",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-09",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2266",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-09",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2266",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "outbound_station_mismatch",
+          "row_index": 2,
+          "flight": "SM474",
+          "withheld": 1
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2258",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2258",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2284",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2284",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "lpl_incomplete",
+          "row_index": 8,
+          "flight": "SM2290",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "reason": "outbound_incomplete",
+          "row_index": 8,
+          "flight": "SM2290",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-13",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2286",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-13",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2286",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-13",
+          "reason": "lpl_incomplete",
+          "row_index": 6,
+          "flight": "SM2884",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-13",
+          "reason": "outbound_incomplete",
+          "row_index": 6,
+          "flight": "SM2884",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "reason": "lpl_incomplete",
+          "row_index": 3,
+          "flight": "SM2260",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "reason": "outbound_incomplete",
+          "row_index": 3,
+          "flight": "SM2260",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "reason": "lpl_incomplete",
+          "row_index": 4,
+          "flight": "SM2264",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "reason": "outbound_incomplete",
+          "row_index": 4,
+          "flight": "SM2264",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "reason": "lpl_incomplete",
+          "row_index": 5,
+          "flight": "SM2282",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "reason": "outbound_incomplete",
+          "row_index": 5,
+          "flight": "SM2282",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-16",
+          "reason": "lpl_incomplete",
+          "row_index": 7,
+          "flight": "SM2266",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-16",
+          "reason": "outbound_incomplete",
+          "row_index": 7,
+          "flight": "SM2266",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-16",
+          "reason": "lpl_incomplete",
+          "row_index": 8,
+          "flight": "SM2280",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-16",
+          "reason": "outbound_incomplete",
+          "row_index": 8,
+          "flight": "SM2280",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-16",
+          "reason": "lpl_incomplete",
+          "row_index": 9,
+          "flight": "SM2282",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-16",
+          "reason": "outbound_incomplete",
+          "row_index": 9,
+          "flight": "SM2282",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-23",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2262",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-23",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2262",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-09",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2262",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-09",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2262",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-17",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2694",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-17",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2694",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-16",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2262",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-16",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2262",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-14",
+          "reason": "lpl_incomplete",
+          "row_index": 1,
+          "flight": "SM2274",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-14",
+          "reason": "outbound_incomplete",
+          "row_index": 1,
+          "flight": "SM2274",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-HRG",
+          "date": "2027-01-24",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-LXR",
+          "date": "2027-03-23",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM2532",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-LXR",
+          "date": "2027-03-23",
+          "reason": "outbound_incomplete",
+          "row_index": 0,
+          "flight": "SM2532",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-LXR",
+          "date": "2027-03-21",
+          "reason": "lpl_incomplete",
+          "row_index": 0,
+          "flight": "SM2282",
+          "lpl_status": "incomplete",
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-LXR",
+          "date": "2027-03-21",
+          "reason": "outbound_incomplete",
+          "row_index": 0,
+          "flight": "SM2282",
+          "termination": "unverified"
+        },
+        {
+          "route": "JED-LXR",
+          "date": "2027-01-09",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-PSD",
+          "date": "2027-02-07",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-PSD",
+          "date": "2027-02-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-PSD",
+          "date": "2027-02-14",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "JED-PSD",
+          "date": "2027-02-21",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "MED-ALY",
+          "date": "2027-05-30",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "MED-ALY",
+          "date": "2027-06-06",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "MED-HRG",
+          "date": "2027-03-23",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "PSD-JED",
+          "date": "2027-02-15",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "PSD-JED",
+          "date": "2027-03-10",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-01-18",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-01-19",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-01-21",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-02",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-04",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-08",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-09",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-22",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-23",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-02-25",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-CAI",
+          "date": "2027-03-22",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HMB",
+          "date": "2027-02-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-01-19",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-01-30",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-02-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-02-12",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-02-13",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-02-14",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-02-16",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "RUH-HRG",
+          "date": "2027-02-17",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "TIF-CAI",
+          "date": "2027-02-16",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "TIF-CAI",
+          "date": "2027-03-11",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "TIF-CAI",
+          "date": "2027-03-14",
+          "reason": "no_lf_result_record"
+        },
+        {
+          "route": "TIF-CAI",
+          "date": "2027-09-06",
+          "reason": "no_lf_result_record"
         }
       ],
-      "valid_empty_no_service_count": 10,
-      "rbd_candidate_rows": 46,
+      "valid_empty_no_service_count": 21528,
+      "rbd_candidate_rows": 15226,
       "rbd_mismatch_count": 0,
       "rbd_not_acquired_count": 0,
       "rbd_unevaluable_payload_count": 0,
@@ -871,16 +2761,1080 @@
     },
     "unresolved_required_items": [
       {
-        "route": "JED-HMB",
-        "date": "2026-12-22",
+        "route": "AHB-CAI",
+        "date": "2027-08-18",
         "sources": [
           "LF"
         ],
         "oal_passes": []
       },
       {
-        "route": "MED-CAI",
-        "date": "2026-12-22",
+        "route": "AHB-CAI",
+        "date": "2027-08-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AHB-HMB",
+        "date": "2027-01-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AHB-HMB",
+        "date": "2027-01-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AHB-HMB",
+        "date": "2027-01-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AHB-HMB",
+        "date": "2027-01-31",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AHB-HMB",
+        "date": "2027-02-07",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AHB-HMB",
+        "date": "2027-02-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "AJF-CAI",
+        "date": "2027-05-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ALY-MED",
+        "date": "2027-03-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ALY-RUH",
+        "date": "2027-09-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ALY-RUH",
+        "date": "2027-09-26",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ATZ-MED",
+        "date": "2027-01-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-GIZ",
+        "date": "2026-12-31",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-GIZ",
+        "date": "2027-02-04",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-MED",
+        "date": "2027-01-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-MED",
+        "date": "2027-01-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-01-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-01-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-01-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-01-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-01-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-03-07",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-03-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-03-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-RUH",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-TIF",
+        "date": "2027-08-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-TUU",
+        "date": "2027-02-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-TUU",
+        "date": "2027-02-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "CAI-TUU",
+        "date": "2027-03-03",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "DMM-CAI",
+        "date": "2027-08-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ELQ-CAI",
+        "date": "2027-03-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ELQ-CAI",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ELQ-CAI",
+        "date": "2027-03-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "ELQ-CAI",
+        "date": "2027-03-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-JED",
+        "date": "2027-03-01",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-MED",
+        "date": "2027-01-18",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-MED",
+        "date": "2027-01-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-MED",
+        "date": "2027-03-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-MED",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-01-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-01-26",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-01-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-01-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-01-29",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-02-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-02-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-02-18",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-02-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-02-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-02-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-03-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-03-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-03-26",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "HRG-RUH",
+        "date": "2027-03-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-03-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-01-03",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2026-12-30",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2026-12-29",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ALY",
+        "date": "2027-01-29",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ASW",
+        "date": "2027-03-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ASW",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ATZ",
+        "date": "2027-03-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ATZ",
+        "date": "2027-03-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ATZ",
+        "date": "2027-03-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-ATZ",
+        "date": "2027-04-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-CAI",
+        "date": "2027-03-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-HMB",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-HMB",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-HMB",
+        "date": "2027-03-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-HMB",
+        "date": "2027-03-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-HMB",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-HRG",
+        "date": "2027-01-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-LXR",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-LXR",
+        "date": "2027-03-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-LXR",
+        "date": "2027-01-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-PSD",
+        "date": "2027-02-07",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-PSD",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-PSD",
+        "date": "2027-02-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "JED-PSD",
+        "date": "2027-02-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "MED-ALY",
+        "date": "2027-05-30",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "MED-ALY",
+        "date": "2027-06-06",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "MED-HRG",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "PSD-JED",
+        "date": "2027-02-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "PSD-JED",
+        "date": "2027-03-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-01-18",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-01-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-01-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-02",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-04",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-02-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-CAI",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HMB",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-01-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-01-30",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-02-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-02-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-02-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-02-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "RUH-HRG",
+        "date": "2027-02-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "TIF-CAI",
+        "date": "2027-02-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "TIF-CAI",
+        "date": "2027-03-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "TIF-CAI",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "route": "TIF-CAI",
+        "date": "2027-09-06",
         "sources": [
           "LF"
         ],
@@ -891,8 +3845,8 @@
       {
         "type": "REQUIRED_DATA_MISSING",
         "severity": "CRITICAL",
-        "route": "JED-HMB",
-        "date": "2026-12-22",
+        "route": "AHB-CAI",
+        "date": "2027-08-18",
         "sources": [
           "LF"
         ],
@@ -901,62 +3855,1397 @@
       {
         "type": "REQUIRED_DATA_MISSING",
         "severity": "CRITICAL",
-        "route": "MED-CAI",
-        "date": "2026-12-22",
+        "route": "AHB-CAI",
+        "date": "2027-08-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AHB-HMB",
+        "date": "2027-01-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AHB-HMB",
+        "date": "2027-01-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AHB-HMB",
+        "date": "2027-01-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AHB-HMB",
+        "date": "2027-01-31",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AHB-HMB",
+        "date": "2027-02-07",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AHB-HMB",
+        "date": "2027-02-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "AJF-CAI",
+        "date": "2027-05-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ALY-MED",
+        "date": "2027-03-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ALY-RUH",
+        "date": "2027-09-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ALY-RUH",
+        "date": "2027-09-26",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ATZ-MED",
+        "date": "2027-01-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-GIZ",
+        "date": "2026-12-31",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-GIZ",
+        "date": "2027-02-04",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-MED",
+        "date": "2027-01-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-MED",
+        "date": "2027-01-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-01-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-01-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-01-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-01-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-01-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-03-07",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-03-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-03-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-RUH",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-TIF",
+        "date": "2027-08-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-TUU",
+        "date": "2027-02-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-TUU",
+        "date": "2027-02-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "CAI-TUU",
+        "date": "2027-03-03",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "DMM-CAI",
+        "date": "2027-08-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ELQ-CAI",
+        "date": "2027-03-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ELQ-CAI",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ELQ-CAI",
+        "date": "2027-03-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "ELQ-CAI",
+        "date": "2027-03-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-JED",
+        "date": "2027-03-01",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-MED",
+        "date": "2027-01-18",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-MED",
+        "date": "2027-01-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-MED",
+        "date": "2027-03-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-MED",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-01-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-01-26",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-01-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-01-28",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-01-29",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-02-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-02-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-02-18",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-02-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-02-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-02-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-03-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-03-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-03-26",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "HRG-RUH",
+        "date": "2027-03-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-03-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-01-03",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2026-12-30",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2026-12-29",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ALY",
+        "date": "2027-01-29",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ASW",
+        "date": "2027-03-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ASW",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ATZ",
+        "date": "2027-03-27",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ATZ",
+        "date": "2027-03-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ATZ",
+        "date": "2027-03-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-ATZ",
+        "date": "2027-04-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-20",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-CAI",
+        "date": "2027-03-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-HMB",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-HMB",
+        "date": "2027-03-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-HMB",
+        "date": "2027-03-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-HMB",
+        "date": "2027-03-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-HMB",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-HRG",
+        "date": "2027-01-24",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-LXR",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-LXR",
+        "date": "2027-03-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-LXR",
+        "date": "2027-01-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-PSD",
+        "date": "2027-02-07",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-PSD",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-PSD",
+        "date": "2027-02-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "JED-PSD",
+        "date": "2027-02-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "MED-ALY",
+        "date": "2027-05-30",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "MED-ALY",
+        "date": "2027-06-06",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "MED-HRG",
+        "date": "2027-03-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "PSD-JED",
+        "date": "2027-02-15",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "PSD-JED",
+        "date": "2027-03-10",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-01-18",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-01-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-01-21",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-02",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-04",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-08",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-09",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-23",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-02-25",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-CAI",
+        "date": "2027-03-22",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HMB",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-01-19",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-01-30",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-02-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-02-12",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-02-13",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-02-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-02-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "RUH-HRG",
+        "date": "2027-02-17",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "TIF-CAI",
+        "date": "2027-02-16",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "TIF-CAI",
+        "date": "2027-03-11",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "TIF-CAI",
+        "date": "2027-03-14",
+        "sources": [
+          "LF"
+        ],
+        "oal_passes": []
+      },
+      {
+        "type": "REQUIRED_DATA_MISSING",
+        "severity": "CRITICAL",
+        "route": "TIF-CAI",
+        "date": "2027-09-06",
         "sources": [
           "LF"
         ],
         "oal_passes": []
       }
     ],
-    "known_flights_unresolved": 1
+    "known_flights_unresolved": 158
   },
   "runtime": {
     "schema_version": 2,
     "sync": {
       "source": "live_api",
-      "server_timestamp": "2026-12-20T07:08:48.162262+03:00",
+      "server_timestamp": "2026-12-20T07:41:27.220356+03:00",
       "age_seconds": 0,
       "stale": false
     },
     "run": {
-      "run_id": "20261220_070615",
+      "run_id": "20261220_071958",
       "tool": "MARKET_INSIGHTS",
       "mode": "LF_ONLY",
       "pipeline": "LEGACY",
-      "state": "COMPLETED",
+      "state": "FAILED",
       "state_source": "final_results",
       "terminal": true,
-      "execution_started_at": "2026-12-20T07:05:49.217801+03:00",
+      "execution_started_at": "2026-12-20T07:19:39.503874+03:00",
       "start_basis": "execution_started_at",
-      "finished_at": "2026-12-20T07:08:47.829007+03:00",
-      "duration_seconds": 178.6
+      "finished_at": "2026-12-20T07:41:26.997716+03:00",
+      "duration_seconds": 1307.5
     },
     "scope": {
       "origins": [
+        "AHB",
         "AJF",
         "ALY",
+        "ASW",
         "ATZ",
         "CAI",
         "DMM",
         "ELQ",
+        "GIZ",
         "HMB",
         "HRG",
         "JED",
         "LXR",
         "MED",
         "PSD",
+        "RMF",
         "RUH",
+        "SSH",
         "TIF",
         "TUU",
         "YNB"
       ],
-      "destinations_count": 16,
-      "routes_count": 43,
-      "dates_count": 1,
+      "destinations_count": 19,
+      "routes_count": 85,
+      "dates_count": 377,
       "date_range": {
-        "first": "2026-12-22",
-        "last": "2026-12-22"
+        "first": "2026-12-20",
+        "last": "2027-12-31"
       },
       "coverage": null,
       "composite_requested": null,
@@ -973,7 +5262,7 @@
       "stage_label": "Whole-run finalization",
       "stage_index": 15,
       "stage_count": 15,
-      "status": "done",
+      "status": "failed",
       "done_units": null,
       "total_units": null,
       "percent": null,
@@ -984,15 +5273,15 @@
     "overall": {
       "stage_index": 15,
       "stage_count": 15,
-      "percent": 100.0,
+      "percent": null,
       "state": "DONE",
       "basis": "none"
     },
     "timing": {
-      "run_elapsed_seconds": 178.6,
-      "stage_elapsed_seconds": 56.1,
+      "run_elapsed_seconds": 1307.5,
+      "stage_elapsed_seconds": 26.7,
       "eta_seconds": 0.0,
-      "estimated_finish_at": "2026-12-20T07:08:47.829007+03:00",
+      "estimated_finish_at": "2026-12-20T07:41:26.997716+03:00",
       "eta_state": "DONE",
       "eta_confidence": null,
       "estimate_at": null,
@@ -1000,8 +5289,8 @@
       "total_eta_state": "DONE"
     },
     "activity": {
-      "last_activity_at": "2026-12-20T07:07:52.030217+03:00",
-      "activity_age_seconds": 56.1,
+      "last_activity_at": "2026-12-20T07:41:00.520613+03:00",
+      "activity_age_seconds": 26.7,
       "quiet_warning": false,
       "stalled": false,
       "stall_reason": null
@@ -1014,7 +5303,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 19.5
+        "elapsed_seconds": 11.3
       },
       {
         "id": "LEGACY_STEP_2_MULTIPROCESSING_MANAGER",
@@ -1032,7 +5321,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.1
+        "elapsed_seconds": 0.5
       },
       {
         "id": "LEGACY_STEP_4_PROCESS_SAFE_STORAGE",
@@ -1041,7 +5330,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.0
+        "elapsed_seconds": 0.3
       },
       {
         "id": "LEGACY_STEP_5_START_OAL_PROCESSOR",
@@ -1077,7 +5366,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 30.2
+        "elapsed_seconds": 17.9
       },
       {
         "id": "LEGACY_STEP_8_PARALLEL_EXECUTION",
@@ -1086,7 +5375,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 12.9
+        "elapsed_seconds": 427.9
       },
       {
         "id": "LEGACY_STEP_8_5_KNOWN_FLIGHT_SUPPLEMENT",
@@ -1095,7 +5384,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 46.2
+        "elapsed_seconds": 634.7
       },
       {
         "id": "LEGACY_STEP_9_EXCEL_WRITE",
@@ -1104,7 +5393,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 5.6
+        "elapsed_seconds": 116.6
       },
       {
         "id": "LEGACY_STEP_10_CONSOLIDATED_LOAD_FACTOR_SUMMARY",
@@ -1113,7 +5402,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.6
+        "elapsed_seconds": 49.1
       },
       {
         "id": "LEGACY_STEP_10_5_DATA_VALIDATION",
@@ -1122,7 +5411,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.1
+        "elapsed_seconds": 2.5
       },
       {
         "id": "LEGACY_STEP_11_SMART_CLEANUP",
@@ -1131,16 +5420,16 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.8
+        "elapsed_seconds": 12.7
       },
       {
         "id": "LEGACY_WHOLE_RUN_FINALIZATION",
         "label": "Whole-run finalization",
-        "status": "done",
+        "status": "failed",
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 56.1
+        "elapsed_seconds": 26.7
       }
     ],
     "families": {
@@ -1157,32 +5446,46 @@
       "technical_shortfalls": 0,
       "stalled": false,
       "blocked_stage": null,
-      "messages": []
+      "messages": [
+        {
+          "level": "error",
+          "text": "Semantic certification FAILED."
+        },
+        {
+          "level": "error",
+          "text": "Run failed at Whole-run finalization: the run did not complete."
+        }
+      ]
     },
     "outputs": {
       "workbooks": [
-        "ALEXANDRIA_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "AL_JOUF_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "AL_QASSIM_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "ASSIUT_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "CAIRO_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "DAMMAM_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "HMB_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "HURGHADA_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "JEDDAH_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "LOAD_FACTOR_SUMMARY_22-12-26_TO_22-DEC-26_generated_at_20dec_07.07.xlsx",
-        "LUXOR_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "MEDINA_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "PSD_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "RIYADH_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "TABUK_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "TAIF_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx",
-        "YANBU_22DEC26_TO_22DEC26_generated_at_20dec_07.06.xlsx"
+        "ABHA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "ALEXANDRIA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "AL_JOUF_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "AL_QASSIM_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "ASSIUT_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "ASWAN_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "CAIRO_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "DAMMAM_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "HMB_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "HURGHADA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "JAZAN_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "JEDDAH_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "LOAD_FACTOR_SUMMARY_20-12-26_TO_31-DEC-27_generated_at_20dec_07.40.xlsx",
+        "LUXOR_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "MARSA_ALAM_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "MEDINA_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "PSD_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "RIYADH_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "SHARM_EL_SHEIKH_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "TABUK_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "TAIF_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx",
+        "YANBU_20DEC26_TO_31DEC27_generated_at_20dec_07.19.xlsx"
       ],
-      "certified_delivery_root": "D:\\CODERED\\LAB\\Artifacts\\outputs\\run_generated_201226_at_07.05",
+      "certified_delivery_root": "D:\\CODERED\\LAB\\Artifacts\\outputs\\run_generated_201226_at_07.17",
       "validation": null,
       "semantic_certification": {
-        "verdict": "PASS",
+        "verdict": "FAIL",
         "metrics": {
           "alternative_rows": 0,
           "alternative_violations": 0,
@@ -1201,7 +5504,7 @@
         "isolated": [],
         "certified_delivery_root": null
       },
-      "uncertified": false,
+      "uncertified": true,
       "snapshot_sync": null,
       "data_completeness": null,
       "public_site": null
@@ -1212,7 +5515,7 @@
     "source": {
       "materialized_view": "run_progress",
       "run_progress_rejected_reason": null,
-      "durable_watermark": "2026-12-20T07:07:52.030217+03:00",
+      "durable_watermark": "2026-12-20T07:41:00.520613+03:00",
       "history": {
         "samples_used": 0,
         "provenance": []
