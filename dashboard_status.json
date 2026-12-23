@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-23T07:27:30.081004",
-  "status": "FAILED",
-  "completion_quality": "failed",
-  "required_missing_count": 3,
-  "phase": "FAILED",
+  "timestamp": "2026-12-23T08:23:46.439366",
+  "status": "COMPLETED",
+  "completion_quality": "complete",
+  "required_missing_count": 0,
+  "phase": "COMPLETED",
   "blocked_stage": null,
   "running": false,
   "active_workers": 0,
@@ -16,10 +16,10 @@
   "stall_threshold_seconds": null,
   "last_activity_at": null,
   "config": {
-    "run_id": "20261223_071251",
+    "run_id": "20261223_081622",
     "mode": "LF_ONLY",
     "oal_coverage_mode": null,
-    "started_at": "2026-12-23T07:12:51.574772",
+    "started_at": "2026-12-23T08:16:22.804363",
     "routes": [
       "AHB-CAI",
       "AHB-HMB",
@@ -109,7 +109,7 @@
     ],
     "routes_count": 85,
     "dates_count": 374,
-    "chunks_count": 2155,
+    "chunks_count": 2156,
     "ports": [
       9222,
       9223,
@@ -137,10 +137,10 @@
     "oal_routes_completed": 0,
     "oal_routes_total": 0,
     "excel": 0.0,
-    "overall": 53.8,
-    "run_completed": false,
+    "overall": 100.0,
+    "run_completed": true,
     "finalizing": false,
-    "phase": "FAILED",
+    "phase": "COMPLETED",
     "local_build_state": null,
     "docx_state": null,
     "archive_state": null,
@@ -149,8 +149,8 @@
     "public_site_live": null
   },
   "tasks": {
-    "total": 2155,
-    "done": 2155,
+    "total": 2156,
+    "done": 2156,
     "running": 0,
     "pending": 0,
     "failed": 0,
@@ -348,8 +348,8 @@
       "done_dates": []
     },
     "CAI-JED": {
-      "total_tasks": 142,
-      "done_tasks": 142,
+      "total_tasks": 143,
+      "done_tasks": 143,
       "pending_dates": [],
       "done_dates": []
     },
@@ -748,45 +748,28 @@
   },
   "live_logs": {
     "lines": [
-      "07:27:12 | INFO     | orchestration.queue_worker_system | Result processor stopped",
-      "============================================================",
-      "[TIMER][STAGE] Whole-run finalization",
-      "EXTRACTION COMPLETE - FINALIZING OUTPUTS",
-      "============================================================",
-      "Tasks Completed: 2155/2155",
-      "Certification pending: the report package must be",
-      "generated, validated and published before this run",
-      "can be recorded as successful.",
-      "============================================================",
-      "07:27:26 | ERROR    | orchestration.queue_worker_system | [LF_ONLY] Finalization failed at data_validation",
-      "Traceback (most recent call last):",
-      "File \"D:\\CODERED\\LAB\\market_insights\\orchestration\\queue_worker_system.py\", line 17036, in _finalize_lf_only_archive",
-      "raise RuntimeError(\"LF validation failed on non-gap errors\")",
-      "RuntimeError: LF validation failed on non-gap errors",
-      "07:27:29 | ERROR    | managers.checkpoint_manager | Run marked as FAILED: LF_ONLY finalization failed at data_validation",
-      "[LF_ONLY] FINAL RUN STATE: LF_ONLY_FINALIZATION_FAILED; data quality=failed; gaps=3"
+      "[LOAD FACTOR] Written 51 rows for TUU-HMB",
+      "[LOAD FACTOR] Written 22 rows for YNB-ALY",
+      "[LOAD FACTOR] Written 1 rows for YNB-ASW",
+      "[LOAD FACTOR] Written 5 rows for YNB-ATZ",
+      "[LOAD FACTOR] Written 366 rows for YNB-CAI",
+      "[LOAD FACTOR] Written 13 rows for YNB-HMB",
+      "[LOAD FACTOR] Written 1 rows for YNB-LXR",
+      "[LF_ONLY] EXCEL_DEFERRED: data-domain validation complete",
+      "[TIMER][STAGE] STEP 11.2 Archive comparison",
+      "[LF PUBLISH] Reconciled with the certified summary: 0 rows updated; 0 published rows not in it",
+      "[TIMER][STAGE] STEP 11.4 Connections to the archive",
+      "[LF ARCHIVE] PUBLISHED RUN_20261223_081622_B003 (15251 flight-days in 3 batches)",
+      "[TIMER][STAGE] STEP 11.5 Fares and lowest classes to the archive",
+      "[TIMER][STAGE] STEP 11.6 Run records and dashboard copy",
+      "08:23:46 | INFO     | managers.checkpoint_manager | Run marked as COMPLETED",
+      "[LF_ONLY] FINAL RUN STATE: SUCCESS; data quality=complete; gaps=0"
     ],
     "file": "FULL_RUN_LOG.log",
-    "total_lines": 61387
+    "total_lines": 11363
   },
   "flight_booking_data": {
     "flights": [
-      {
-        "flight": "SM986",
-        "route": "JED-ASW",
-        "date": "Monday, December 28, 2026",
-        "lst_sold": "2026-12-22 00:00:00",
-        "to_day": 0,
-        "y_day": 2,
-        "weekly": 5,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "CLOSED",
-        "lf_percent": 99.4,
-        "capacity": 180,
-        "booked": 179,
-        "extracted_at": "2026-12-23T07:18:39.663361"
-      },
       {
         "flight": "SM480",
         "route": "JED-CAI",
@@ -801,23 +784,23 @@
         "lf_percent": 100.0,
         "capacity": 176,
         "booked": 176,
-        "extracted_at": "2026-12-23T07:18:38.843090"
+        "extracted_at": "2026-12-23T08:21:12.007303"
       },
       {
-        "flight": "SM474",
-        "route": "JED-ASW",
-        "date": "Monday, December 28, 2026",
+        "flight": "SM444",
+        "route": "AHB-CAI",
+        "date": "Thursday, December 24, 2026",
         "lst_sold": "2026-12-21 00:00:00",
         "to_day": 0,
         "y_day": 0,
-        "weekly": 6,
+        "weekly": 102,
         "lpl_status": "complete",
         "lpl_reason": "complete",
-        "lowest_avail": "X9",
-        "lf_percent": 53.3,
+        "lowest_avail": "CLOSED",
+        "lf_percent": 100.0,
         "capacity": 180,
-        "booked": 96,
-        "extracted_at": "2026-12-23T07:18:37.278578"
+        "booked": 180,
+        "extracted_at": "2026-12-23T08:21:11.207739"
       },
       {
         "flight": "SM478",
@@ -833,7 +816,23 @@
         "lf_percent": 81.8,
         "capacity": 176,
         "booked": 144,
-        "extracted_at": "2026-12-23T07:18:36.164653"
+        "extracted_at": "2026-12-23T08:21:09.537980"
+      },
+      {
+        "flight": "SM986",
+        "route": "JED-ASW",
+        "date": "Monday, December 28, 2026",
+        "lst_sold": "2026-12-22 00:00:00",
+        "to_day": 0,
+        "y_day": 2,
+        "weekly": 5,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "CLOSED",
+        "lf_percent": 99.4,
+        "capacity": 180,
+        "booked": 179,
+        "extracted_at": "2026-12-23T08:21:07.877953"
       },
       {
         "flight": "SM476",
@@ -849,23 +848,55 @@
         "lf_percent": 90.9,
         "capacity": 176,
         "booked": 160,
-        "extracted_at": "2026-12-23T07:18:33.314274"
+        "extracted_at": "2026-12-23T08:21:06.780725"
       },
       {
-        "flight": "SM986",
+        "flight": "SM474",
         "route": "JED-ASW",
-        "date": "Monday, January 04, 2027",
-        "lst_sold": "2026-12-17 00:00:00",
+        "date": "Monday, December 28, 2026",
+        "lst_sold": "2026-12-21 00:00:00",
         "to_day": 0,
         "y_day": 0,
-        "weekly": 172,
+        "weekly": 6,
         "lpl_status": "complete",
         "lpl_reason": "complete",
-        "lowest_avail": "Y4",
-        "lf_percent": 97.2,
+        "lowest_avail": "X9",
+        "lf_percent": 53.3,
         "capacity": 180,
-        "booked": 175,
-        "extracted_at": "2026-12-23T07:18:30.807657"
+        "booked": 96,
+        "extracted_at": "2026-12-23T08:21:05.437119"
+      },
+      {
+        "flight": "SM988",
+        "route": "JED-CAI",
+        "date": "Sunday, January 03, 2027",
+        "lst_sold": "2026-12-23 00:00:00",
+        "to_day": 1,
+        "y_day": 3,
+        "weekly": 5,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "U9",
+        "lf_percent": 51.1,
+        "capacity": 180,
+        "booked": 92,
+        "extracted_at": "2026-12-23T08:21:02.018739"
+      },
+      {
+        "flight": "SM982",
+        "route": "JED-CAI",
+        "date": "Sunday, January 03, 2027",
+        "lst_sold": "2026-12-23 00:00:00",
+        "to_day": 3,
+        "y_day": 29,
+        "weekly": 53,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "U1",
+        "lf_percent": 28.9,
+        "capacity": 180,
+        "booked": 52,
+        "extracted_at": "2026-12-23T08:20:59.888400"
       },
       {
         "flight": "SM480",
@@ -881,7 +912,23 @@
         "lf_percent": 99.4,
         "capacity": 176,
         "booked": 175,
-        "extracted_at": "2026-12-23T07:18:27.951319"
+        "extracted_at": "2026-12-23T08:21:01.853976"
+      },
+      {
+        "flight": "SM986",
+        "route": "JED-ASW",
+        "date": "Monday, January 04, 2027",
+        "lst_sold": "2026-12-17 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 172,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "Y4",
+        "lf_percent": 97.2,
+        "capacity": 180,
+        "booked": 175,
+        "extracted_at": "2026-12-23T08:20:59.442511"
       },
       {
         "flight": "SM478",
@@ -897,7 +944,55 @@
         "lf_percent": 92.6,
         "capacity": 176,
         "booked": 163,
-        "extracted_at": "2026-12-23T07:18:25.073144"
+        "extracted_at": "2026-12-23T08:20:59.374601"
+      },
+      {
+        "flight": "SM496",
+        "route": "MED-CAI",
+        "date": "Monday, December 28, 2026",
+        "lst_sold": "2026-12-22 00:00:00",
+        "to_day": 0,
+        "y_day": 1,
+        "weekly": 2,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "G2",
+        "lf_percent": 98.9,
+        "capacity": 176,
+        "booked": 174,
+        "extracted_at": "2026-12-23T08:20:58.613911"
+      },
+      {
+        "flight": "SM480",
+        "route": "JED-CAI",
+        "date": "Sunday, January 03, 2027",
+        "lst_sold": "2026-12-22 00:00:00",
+        "to_day": 0,
+        "y_day": 2,
+        "weekly": 9,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "S7",
+        "lf_percent": 76.7,
+        "capacity": 176,
+        "booked": 135,
+        "extracted_at": "2026-12-23T08:20:58.331773"
+      },
+      {
+        "flight": "SM443",
+        "route": "CAI-AHB",
+        "date": "Friday, December 25, 2026",
+        "lst_sold": "2026-12-23 00:00:00",
+        "to_day": 1,
+        "y_day": 0,
+        "weekly": 14,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "B1",
+        "lf_percent": 99.4,
+        "capacity": 175,
+        "booked": 174,
+        "extracted_at": "2026-12-23T08:20:56.976322"
       },
       {
         "flight": "SM988",
@@ -913,7 +1008,7 @@
         "lf_percent": 31.7,
         "capacity": 180,
         "booked": 57,
-        "extracted_at": "2026-12-23T07:18:22.260096"
+        "extracted_at": "2026-12-23T08:20:56.454773"
       },
       {
         "flight": "SM984",
@@ -929,178 +1024,82 @@
         "lf_percent": 69.4,
         "capacity": 180,
         "booked": 125,
-        "extracted_at": "2026-12-23T07:18:20.764097"
+        "extracted_at": "2026-12-23T08:20:54.895910"
       },
       {
         "flight": "SM494",
         "route": "MED-CAI",
-        "date": "Thursday, December 31, 2026",
+        "date": "Monday, December 28, 2026",
+        "lst_sold": "2026-12-22 00:00:00",
+        "to_day": 0,
+        "y_day": 1,
+        "weekly": 22,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "U8",
+        "lf_percent": 80.6,
+        "capacity": 180,
+        "booked": 145,
+        "extracted_at": "2026-12-23T08:20:56.158012"
+      },
+      {
+        "flight": "SM478",
+        "route": "JED-CAI",
+        "date": "Sunday, January 03, 2027",
         "lst_sold": "2026-12-20 00:00:00",
         "to_day": 0,
         "y_day": 0,
-        "weekly": 37,
+        "weekly": 43,
         "lpl_status": "complete",
         "lpl_reason": "complete",
-        "lowest_avail": "H1",
+        "lowest_avail": "Y5",
+        "lf_percent": 97.2,
+        "capacity": 176,
+        "booked": 171,
+        "extracted_at": "2026-12-23T08:20:55.657181"
+      },
+      {
+        "flight": "SM476",
+        "route": "JED-CAI",
+        "date": "Sunday, January 03, 2027",
+        "lst_sold": "2026-12-15 00:00:00",
+        "to_day": 0,
+        "y_day": 0,
+        "weekly": 0,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "CLOSED",
+        "lf_percent": 110.6,
+        "capacity": 180,
+        "booked": 199,
+        "extracted_at": "2026-12-23T08:20:53.132993"
+      },
+      {
+        "flight": "SM478",
+        "route": "JED-CAI",
+        "date": "Wednesday, December 23, 2026",
+        "lst_sold": "2026-12-23 00:00:00",
+        "to_day": 1,
+        "y_day": 11,
+        "weekly": 16,
+        "lpl_status": "complete",
+        "lpl_reason": "complete",
+        "lowest_avail": "L1",
         "lf_percent": 98.9,
         "capacity": 180,
         "booked": 178,
-        "extracted_at": "2026-12-23T07:18:20.136011"
-      },
-      {
-        "flight": "SM433",
-        "route": "CAI-DMM",
-        "date": "Thursday, December 24, 2026",
-        "lst_sold": "2026-12-22 00:00:00",
-        "to_day": 0,
-        "y_day": 8,
-        "weekly": 50,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "K5",
-        "lf_percent": 97.2,
-        "capacity": 179,
-        "booked": 174,
-        "extracted_at": "2026-12-23T07:18:11.501300"
-      },
-      {
-        "flight": "SM988",
-        "route": "JED-CAI",
-        "date": "Monday, January 04, 2027",
-        "lst_sold": "2026-12-07 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 0,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "Q7",
-        "lf_percent": 95.6,
-        "capacity": 180,
-        "booked": 172,
-        "extracted_at": "2026-12-23T07:18:19.655451"
-      },
-      {
-        "flight": "SM976",
-        "route": "JED-ASW",
-        "date": "Monday, January 04, 2027",
-        "lst_sold": "2026-12-20 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 134,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "L9",
-        "lf_percent": 74.4,
-        "capacity": 180,
-        "booked": 134,
-        "extracted_at": "2026-12-23T07:18:18.008639"
-      },
-      {
-        "flight": "SM480",
-        "route": "JED-CAI",
-        "date": "Tuesday, December 29, 2026",
-        "lst_sold": "2026-12-20 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 1,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "CLOSED",
-        "lf_percent": 100.0,
-        "capacity": 176,
-        "booked": 176,
-        "extracted_at": "2026-12-23T07:18:17.841621"
-      },
-      {
-        "flight": "SM492",
-        "route": "JED-HMB",
-        "date": "Saturday, January 02, 2027",
-        "lst_sold": "2026-12-13 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 0,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "S3",
-        "lf_percent": 46.6,
-        "capacity": 176,
-        "booked": 82,
-        "extracted_at": "2026-12-23T07:18:17.764012"
-      },
-      {
-        "flight": "SM480",
-        "route": "JED-CAI",
-        "date": "Monday, January 04, 2027",
-        "lst_sold": "2026-12-06 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 0,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "CLOSED",
-        "lf_percent": 102.3,
-        "capacity": 176,
-        "booked": 180,
-        "extracted_at": "2026-12-23T07:18:17.229361"
-      },
-      {
-        "flight": "SM492",
-        "route": "JED-ALY",
-        "date": "Saturday, December 26, 2026",
-        "lst_sold": "2026-12-05 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 0,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "K5",
-        "lf_percent": 96.7,
-        "capacity": 180,
-        "booked": 174,
-        "extracted_at": "2026-12-23T07:18:16.907726"
-      },
-      {
-        "flight": "SM458",
-        "route": "JED-ALY",
-        "date": "Saturday, December 26, 2026",
-        "lst_sold": "2026-12-21 00:00:00",
-        "to_day": 0,
-        "y_day": 0,
-        "weekly": 10,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "L9",
-        "lf_percent": 90.6,
-        "capacity": 180,
-        "booked": 163,
-        "extracted_at": "2026-12-23T07:18:14.615499"
-      },
-      {
-        "flight": "SM454",
-        "route": "JED-HMB",
-        "date": "Saturday, January 02, 2027",
-        "lst_sold": "2026-12-22 00:00:00",
-        "to_day": 0,
-        "y_day": 14,
-        "weekly": 41,
-        "lpl_status": "complete",
-        "lpl_reason": "complete",
-        "lowest_avail": "T9",
-        "lf_percent": 47.7,
-        "capacity": 176,
-        "booked": 84,
-        "extracted_at": "2026-12-23T07:18:15.661308"
+        "extracted_at": "2026-12-23T08:20:55.131738"
       }
     ],
-    "updated_at": "2026-12-23T07:18:39.672664",
-    "total_extracted": 1820
+    "updated_at": "2026-12-23T08:21:12.020059",
+    "total_extracted": 2939
   },
   "validation": {
-    "timestamp": "2026-12-23T07:26:46.000992",
-    "passed": false,
+    "timestamp": "2026-12-23T08:22:29.480615",
+    "passed": true,
     "routes_checked": 85,
     "dates_expected": 374,
-    "required_missing_count": 3,
+    "required_missing_count": 0,
     "required_route_date_count": 0,
     "intentional_exclusion_count": 0,
     "lf": {
@@ -1110,13 +1109,6 @@
       "valid_empty_no_service_count": 1425,
       "inventory_only_flight_count": 61,
       "inventory_only_flights": [
-        {
-          "route": "JED-ALY",
-          "date": "2027-03-13",
-          "flight": "SM2832",
-          "sold": 175,
-          "lpl_reason": "flight_not_operational"
-        },
         {
           "route": "JED-ALY",
           "date": "2027-03-17",
@@ -1136,41 +1128,6 @@
           "date": "2027-03-09",
           "flight": "SM2288",
           "sold": 180,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-ALY",
-          "date": "2027-03-12",
-          "flight": "SM2832",
-          "sold": 180,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-ALY",
-          "date": "2027-03-16",
-          "flight": "SM2832",
-          "sold": 175,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-ALY",
-          "date": "2027-03-19",
-          "flight": "SM2572",
-          "sold": 170,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-ALY",
-          "date": "2027-03-19",
-          "flight": "SM2832",
-          "sold": 175,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-ALY",
-          "date": "2027-03-10",
-          "flight": "SM2272",
-          "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
         {
@@ -1196,8 +1153,50 @@
         },
         {
           "route": "JED-ALY",
+          "date": "2027-03-12",
+          "flight": "SM2832",
+          "sold": 180,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-13",
+          "flight": "SM2832",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-16",
+          "flight": "SM2832",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-10",
+          "flight": "SM2272",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
           "date": "2027-03-15",
           "flight": "SM2268",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-19",
+          "flight": "SM2572",
+          "sold": 170,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-ALY",
+          "date": "2027-03-19",
+          "flight": "SM2832",
           "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
@@ -1231,13 +1230,6 @@
         },
         {
           "route": "JED-ATZ",
-          "date": "2027-03-12",
-          "flight": "SM2268",
-          "sold": 175,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-ATZ",
           "date": "2027-03-27",
           "flight": "SM2290",
           "sold": 180,
@@ -1251,16 +1243,51 @@
           "lpl_reason": "flight_cancelled"
         },
         {
-          "route": "JED-CAI",
-          "date": "2027-03-13",
-          "flight": "SM2286",
+          "route": "JED-ATZ",
+          "date": "2027-03-12",
+          "flight": "SM2268",
           "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-13",
-          "flight": "SM2884",
+          "date": "2027-03-08",
+          "flight": "SM2264",
+          "sold": 180,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-11",
+          "flight": "SM2272",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-02-13",
+          "flight": "SM2272",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "flight": "SM2260",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "flight": "SM2264",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-15",
+          "flight": "SM2282",
           "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
@@ -1329,37 +1356,44 @@
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-12",
-          "flight": "SM2258",
-          "sold": 170,
+          "date": "2027-03-13",
+          "flight": "SM2286",
+          "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-12",
+          "date": "2027-03-13",
+          "flight": "SM2884",
+          "sold": 175,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-20",
           "flight": "SM2262",
-          "sold": 170,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-12",
-          "flight": "SM2274",
-          "sold": 170,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-11",
-          "flight": "SM2272",
           "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
         {
           "route": "JED-CAI",
-          "date": "2027-02-13",
-          "flight": "SM2272",
-          "sold": 175,
+          "date": "2027-03-21",
+          "flight": "SM2268",
+          "sold": 170,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "flight": "SM2284",
+          "sold": 170,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-21",
+          "flight": "SM2288",
+          "sold": 170,
           "lpl_reason": "flight_not_operational"
         },
         {
@@ -1399,48 +1433,6 @@
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-10",
-          "flight": "SM2264",
-          "sold": 175,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-10",
-          "flight": "SM2288",
-          "sold": 175,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-08",
-          "flight": "SM2264",
-          "sold": 180,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-21",
-          "flight": "SM2268",
-          "sold": 170,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-21",
-          "flight": "SM2284",
-          "sold": 170,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-21",
-          "flight": "SM2288",
-          "sold": 170,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-CAI",
           "date": "2027-03-14",
           "flight": "SM2258",
           "sold": 175,
@@ -1462,30 +1454,51 @@
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-15",
-          "flight": "SM2260",
-          "sold": 175,
+          "date": "2027-03-12",
+          "flight": "SM2258",
+          "sold": 170,
           "lpl_reason": "flight_not_operational"
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-15",
+          "date": "2027-03-12",
+          "flight": "SM2262",
+          "sold": 170,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-12",
+          "flight": "SM2274",
+          "sold": 170,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-10",
           "flight": "SM2264",
           "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
         {
           "route": "JED-CAI",
-          "date": "2027-03-15",
-          "flight": "SM2282",
+          "date": "2027-03-10",
+          "flight": "SM2288",
           "sold": 175,
           "lpl_reason": "flight_not_operational"
         },
         {
-          "route": "JED-CAI",
-          "date": "2027-03-20",
+          "route": "JED-HMB",
+          "date": "2027-03-14",
+          "flight": "SM2274",
+          "sold": 180,
+          "lpl_reason": "flight_not_operational"
+        },
+        {
+          "route": "JED-HMB",
+          "date": "2027-03-23",
           "flight": "SM2262",
-          "sold": 175,
+          "sold": 180,
           "lpl_reason": "flight_not_operational"
         },
         {
@@ -1510,16 +1523,9 @@
           "lpl_reason": "flight_not_operational"
         },
         {
-          "route": "JED-HMB",
-          "date": "2027-03-23",
-          "flight": "SM2262",
-          "sold": 180,
-          "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-HMB",
-          "date": "2027-03-14",
-          "flight": "SM2274",
+          "route": "JED-LXR",
+          "date": "2027-03-21",
+          "flight": "SM2282",
           "sold": 180,
           "lpl_reason": "flight_not_operational"
         },
@@ -1529,16 +1535,20 @@
           "flight": "SM2532",
           "sold": 180,
           "lpl_reason": "flight_not_operational"
-        },
-        {
-          "route": "JED-LXR",
-          "date": "2027-03-21",
-          "flight": "SM2282",
-          "sold": 180,
-          "lpl_reason": "flight_not_operational"
         }
       ],
       "withheld_connections_confirmed": [
+        {
+          "route": "JED-CAI",
+          "date": "2027-03-14",
+          "flight": "SM474",
+          "onward": [
+            {
+              "flight": "SM2809",
+              "route": "HRG-FCO"
+            }
+          ]
+        },
         {
           "route": "JED-CAI",
           "date": "2027-02-11",
@@ -1577,17 +1587,6 @@
               "route": "HRG-OSL"
             }
           ]
-        },
-        {
-          "route": "JED-CAI",
-          "date": "2027-03-14",
-          "flight": "SM474",
-          "onward": [
-            {
-              "flight": "SM2809",
-              "route": "HRG-FCO"
-            }
-          ]
         }
       ],
       "rbd_candidate_rows": 15251,
@@ -1613,29 +1612,28 @@
       "fatal_unresolved": []
     },
     "unresolved_required_items": [],
-    "warnings": [],
-    "known_flights_unresolved": 3
+    "warnings": []
   },
   "runtime": {
     "schema_version": 2,
     "sync": {
       "source": "live_api",
-      "server_timestamp": "2026-12-23T07:27:30.083563+03:00",
+      "server_timestamp": "2026-12-23T08:23:46.441173+03:00",
       "age_seconds": 0,
       "stale": false
     },
     "run": {
-      "run_id": "20261223_071251",
+      "run_id": "20261223_081622",
       "tool": "MARKET_INSIGHTS",
       "mode": "LF_ONLY",
       "pipeline": "LEGACY",
-      "state": "FAILED",
+      "state": "COMPLETED",
       "state_source": "final_results",
       "terminal": true,
-      "execution_started_at": "2026-12-23T07:12:35.925742+03:00",
+      "execution_started_at": "2026-12-23T08:16:03.037158+03:00",
       "start_basis": "execution_started_at",
-      "finished_at": "2026-12-23T07:27:29.739687+03:00",
-      "duration_seconds": 893.8
+      "finished_at": "2026-12-23T08:23:40.230252+03:00",
+      "duration_seconds": 457.2
     },
     "scope": {
       "origins": [
@@ -1679,11 +1677,11 @@
       "active_searches_basis": null
     },
     "current": {
-      "stage_id": "LEGACY_WHOLE_RUN_FINALIZATION",
-      "stage_label": "Whole-run finalization",
-      "stage_index": 14,
-      "stage_count": 14,
-      "status": "failed",
+      "stage_id": "LEGACY_STEP_11_6_RUN_RECORDS_AND_DASHBOARD_COPY",
+      "stage_label": "STEP 11.6 Run records and dashboard copy",
+      "stage_index": 19,
+      "stage_count": 19,
+      "status": "done",
       "done_units": null,
       "total_units": null,
       "percent": null,
@@ -1692,17 +1690,17 @@
       "resumed_durable": null
     },
     "overall": {
-      "stage_index": 14,
-      "stage_count": 14,
-      "percent": null,
+      "stage_index": 19,
+      "stage_count": 19,
+      "percent": 100.0,
       "state": "DONE",
       "basis": "none"
     },
     "timing": {
-      "run_elapsed_seconds": 893.8,
-      "stage_elapsed_seconds": 17.2,
+      "run_elapsed_seconds": 457.2,
+      "stage_elapsed_seconds": 6.2,
       "eta_seconds": 0.0,
-      "estimated_finish_at": "2026-12-23T07:27:29.739687+03:00",
+      "estimated_finish_at": "2026-12-23T08:23:40.230252+03:00",
       "eta_state": "DONE",
       "eta_confidence": null,
       "estimate_at": null,
@@ -1710,8 +1708,8 @@
       "total_eta_state": "DONE"
     },
     "activity": {
-      "last_activity_at": "2026-12-23T07:27:12.915885+03:00",
-      "activity_age_seconds": 17.2,
+      "last_activity_at": "2026-12-23T08:23:40.228065+03:00",
+      "activity_age_seconds": 6.2,
       "quiet_warning": false,
       "stalled": false,
       "stall_reason": null
@@ -1724,7 +1722,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 10.4
+        "elapsed_seconds": 15.8
       },
       {
         "id": "LEGACY_STEP_2_MULTIPROCESSING_MANAGER",
@@ -1733,7 +1731,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.4
+        "elapsed_seconds": 0.3
       },
       {
         "id": "LEGACY_STEP_3_TIER_QUEUE_MANAGER",
@@ -1742,7 +1740,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.7
+        "elapsed_seconds": 0.4
       },
       {
         "id": "LEGACY_STEP_4_PROCESS_SAFE_STORAGE",
@@ -1751,7 +1749,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 0.6
+        "elapsed_seconds": 0.4
       },
       {
         "id": "LEGACY_STEP_5_START_OAL_PROCESSOR",
@@ -1778,7 +1776,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 12.7
+        "elapsed_seconds": 10.8
       },
       {
         "id": "LEGACY_STEP_8_PARALLEL_EXECUTION",
@@ -1787,7 +1785,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 348.8
+        "elapsed_seconds": 298.4
       },
       {
         "id": "LEGACY_STEP_8_5_KNOWN_FLIGHT_SUPPLEMENT",
@@ -1805,7 +1803,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 280.5
+        "elapsed_seconds": 20.1
       },
       {
         "id": "LEGACY_STEP_9_1_MERGING_RECOVERED_DAYS__ROUND_1",
@@ -1814,7 +1812,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 175.4
+        "elapsed_seconds": 5.7
       },
       {
         "id": "LEGACY_STEP_9_4_LAST_ARCHIVE_BATCH",
@@ -1823,7 +1821,7 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 13.8
+        "elapsed_seconds": 28.9
       },
       {
         "id": "LEGACY_STEP_10_5_DATA_VALIDATION",
@@ -1832,16 +1830,61 @@
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 28.9
+        "elapsed_seconds": 48.3
       },
       {
         "id": "LEGACY_WHOLE_RUN_FINALIZATION",
         "label": "Whole-run finalization",
-        "status": "failed",
+        "status": "done",
         "done": null,
         "total": null,
         "percent": null,
-        "elapsed_seconds": 17.2
+        "elapsed_seconds": 11.1
+      },
+      {
+        "id": "LEGACY_STEP_11_1_FINAL_CHECK_OF_EVERY_LF_ROW",
+        "label": "STEP 11.1 Final check of every LF row",
+        "status": "done",
+        "done": null,
+        "total": null,
+        "percent": null,
+        "elapsed_seconds": 5.3
+      },
+      {
+        "id": "LEGACY_STEP_11_2_ARCHIVE_COMPARISON",
+        "label": "STEP 11.2 Archive comparison",
+        "status": "done",
+        "done": null,
+        "total": null,
+        "percent": null,
+        "elapsed_seconds": 0.1
+      },
+      {
+        "id": "LEGACY_STEP_11_4_CONNECTIONS_TO_THE_ARCHIVE",
+        "label": "STEP 11.4 Connections to the archive",
+        "status": "done",
+        "done": null,
+        "total": null,
+        "percent": null,
+        "elapsed_seconds": 1.3
+      },
+      {
+        "id": "LEGACY_STEP_11_5_FARES_AND_LOWEST_CLASSES_TO_THE_ARCHIVE",
+        "label": "STEP 11.5 Fares and lowest classes to the archive",
+        "status": "done",
+        "done": null,
+        "total": null,
+        "percent": null,
+        "elapsed_seconds": 6.6
+      },
+      {
+        "id": "LEGACY_STEP_11_6_RUN_RECORDS_AND_DASHBOARD_COPY",
+        "label": "STEP 11.6 Run records and dashboard copy",
+        "status": "done",
+        "done": null,
+        "total": null,
+        "percent": null,
+        "elapsed_seconds": 6.2
       }
     ],
     "families": {
@@ -1858,16 +1901,11 @@
       "technical_shortfalls": 0,
       "stalled": false,
       "blocked_stage": null,
-      "messages": [
-        {
-          "level": "error",
-          "text": "Run failed at Whole-run finalization: the run did not complete."
-        }
-      ]
+      "messages": []
     },
     "outputs": {
       "workbooks": [],
-      "certified_delivery_root": "D:\\CODERED\\LAB\\Artifacts\\outputs\\run_generated_231226_at_07.11",
+      "certified_delivery_root": "D:\\CODERED\\LAB\\Artifacts\\outputs\\run_generated_231226_at_08.15",
       "validation": null,
       "semantic_certification": null,
       "uncertified": false,
@@ -1881,7 +1919,7 @@
     "source": {
       "materialized_view": "run_progress",
       "run_progress_rejected_reason": null,
-      "durable_watermark": "2026-12-23T07:27:12.915885+03:00",
+      "durable_watermark": "2026-12-23T08:23:40.228065+03:00",
       "history": {
         "samples_used": 0,
         "provenance": []
